@@ -1,0 +1,10 @@
+C:\Users\UCC20416\source\repos\Semana09-Practica\Semana09-Practica\bin\Debug\Semana09-Practica.exe.config
+C:\Users\UCC20416\source\repos\Semana09-Practica\Semana09-Practica\bin\Debug\Semana09-Practica.exe
+C:\Users\UCC20416\source\repos\Semana09-Practica\Semana09-Practica\bin\Debug\Semana09-Practica.pdb
+C:\Users\UCC20416\source\repos\Semana09-Practica\Semana09-Practica\bin\Debug\Clases.dll
+C:\Users\UCC20416\source\repos\Semana09-Practica\Semana09-Practica\bin\Debug\Clases.pdb
+C:\Users\UCC20416\source\repos\Semana09-Practica\Semana09-Practica\obj\Debug\Semana09-Practica.csproj.AssemblyReference.cache
+C:\Users\UCC20416\source\repos\Semana09-Practica\Semana09-Practica\obj\Debug\Semana09-Practica.csproj.CoreCompileInputs.cache
+C:\Users\UCC20416\source\repos\Semana09-Practica\Semana09-Practica\obj\Debug\Semana09.57820A4A.Up2Date
+C:\Users\UCC20416\source\repos\Semana09-Practica\Semana09-Practica\obj\Debug\Semana09-Practica.exe
+C:\Users\UCC20416\source\repos\Semana09-Practica\Semana09-Practica\obj\Debug\Semana09-Practica.pdb
